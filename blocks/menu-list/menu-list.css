@@ -1,0 +1,65 @@
+.menu-list .menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.menu-list .menu-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 6%);
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-list .menu-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.menu-list .menu-card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-list .menu-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.menu-list .menu-card-header h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.menu-list .menu-price {
+  font-weight: 700;
+  color: #b45309;
+  white-space: nowrap;
+}
+
+.menu-list .menu-tag {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.menu-list .menu-card-body p {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
